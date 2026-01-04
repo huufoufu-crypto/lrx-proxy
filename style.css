@@ -1,0 +1,20 @@
+body {
+  background: linear-gradient(135deg,#020024,#090979,#00d4ff);
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+.admin {
+  margin: 10px;
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: none;
+}
+
+.card {
+  background: rgba(255,255,255,0.15);
+  margin: 10px;
+  padding: 20px;
+  border-radius: 15px;
+}
